@@ -1,5 +1,5 @@
-import './componentA.css';
-function componentA() 
+import './ComponentA.css';
+function ComponentA() 
 {
     function TestA()
     {
@@ -16,4 +16,4 @@ function componentA()
     );
 }
 
-export default componentA;
+export default ComponentA;

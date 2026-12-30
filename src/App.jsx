@@ -1,4 +1,4 @@
-import {UseState} from 'react';
+import { react } from 'react';
 import {Routes, Route, useNavigate} from 'react-router-dom';
 import './App.css';
 import CompA from './ComponentA.jsx';
@@ -6,7 +6,7 @@ import CompB from './ComponentB.jsx';
 import CompC from './ComponentC.jsx';
 import './ComponentA.css';
 import './ComponentB.css';
-import './ComponentC.css';
+import './ComponentC.css';  
 import { BrowserRouter } from 'react-router-dom';
 
 function Navigation()
@@ -20,24 +20,18 @@ function Navigation()
     </div>
   );
 }
-
-function App()
-{
-  return(
+function App() {
+  return (
     <>
-      <BrowserRouter> 
-        <Navigation/>
-        <Routes>
-          <Route path='/a' element={<CompA/>}/>
-          <Route path='/b' element={<CompB/>}/>
-          <Route path='/c' element={<CompC/>}/>
-        </Routes>
-      </BrowserRouter>
+    <BrowserRouter>
+      <Navigation/>
+      <Routes>
+        <Route path='/a' element={<CompA/>}/>
+        <Route path='/b' element={<CompB/>}/>
+        <Route path='/c' element={<CompC/>}/>
+      </Routes>
+    </BrowserRouter>
     </>
   );
-
 }
-
 export default App;
-
-  
